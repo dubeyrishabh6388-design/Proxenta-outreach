@@ -1508,7 +1508,7 @@ body { font-size: 14px; line-height: 20px; background: var(--paper); }
 @container app (max-width: 380px) { .agentchip .lbl { display: none; } .agentchip { padding: 0 10px; } }
 
 /* ── The page ── */
-.inner { max-width: 1280px; padding: 24px max(28px, env(safe-area-inset-right, 0px)) 24px max(28px, env(safe-area-inset-left, 0px)); }
+.inner { max-width: 100%; padding: 24px max(32px, env(safe-area-inset-right, 0px)) 96px max(32px, env(safe-area-inset-left, 0px)); }
 @container app (max-width: 760px) {
   .inner { padding: 20px max(16px, env(safe-area-inset-right, 0px)) 20px max(16px, env(safe-area-inset-left, 0px)); }
 }
@@ -1521,7 +1521,7 @@ body { font-size: 14px; line-height: 20px; background: var(--paper); }
 .headrow { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
 .section-head p.answer {
   margin-top: 6px; font-size: 22px; line-height: 30px; font-weight: 600; letter-spacing: -0.02em;
-  color: var(--fg); max-width: 780px; text-wrap: balance;
+  color: var(--fg); max-width: 100%; text-wrap: balance;
 }
 .answer .agent-name { color: var(--accent); }
 @container app (max-width: 560px) { .section-head p.answer, .section-head h1 { font-size: 19px; line-height: 26px; } .section-head.has-answer h1 { font-size: 12px; line-height: 16px; } }
