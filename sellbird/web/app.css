@@ -62,18 +62,18 @@
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
-  /* Proxenta Outreach — Pista, White & Red (light). */
-  --surface: #FFFFFF; --subtle: #F2F8EE; --hover: #E7F2E1; --chip: #EBF4E6;
-  --line: #CFE2C6; --line2: #B8D2AC; --field-edge: #7A9170;
+  /* Proxenta Outreach — White canvas, Pista sections, Red accents (light). */
+  --surface: #EFF7EB; --subtle: #E3F0DC; --hover: #DCECD4; --chip: #E3F0DC;
+  --line: #CBE0C2; --line2: #B3CFA7; --field-edge: #7A9170;
   --fg: #162015; --fg2: #465742; --fg3: #647560;
   --accent: #D62828; --accent-h: #B51D1D; --on: #FFFFFF; --soft: #FDECEC;
   --accent-line: #F5BDBD; --chart-muted: #E8C4C4;
-  --good: #1F7A47; --good-bg: #E3F4EA;
+  --good: #1F7A47; --good-bg: #DCF2E5;
   --wait: #9C5308; --wait-bg: #FCF2DF;
   --bad:  #B91C1C; --bad-bg:  #FEE2E2;
   --active: #D62828; --active-bg: #FDECEC;
-  --note: #465742; --note-bg: #EBF4E6;
-  --track: #D5E5CD; --canvas: #EAF4E5;
+  --note: #465742; --note-bg: #E3F0DC;
+  --track: #D5E5CD; --canvas: #FFFFFF;
   --c1: #D62828; --c2: #4D8B31; --c3: #1F7A47; --c4: #B45309;
   --dock-shadow: 0 0 0 1px rgb(24 44 58 / .08), 0 2px 4px rgb(24 44 58 / .08), 0 18px 40px -12px rgb(24 44 58 / .35);
   --shadow-pop: 0 0 0 1px rgb(24 44 58 / .08), 0 16px 40px -12px rgb(24 44 58 / .3);
@@ -1440,7 +1440,7 @@ button.row { border-radius: 0; }
    ══════════════════════════════════════════════════════════════ */
 
 :root {
-  --paper: #EAF4E5;
+  --paper: #FFFFFF;
   --good-line: #BFE3CD; --wait-line: #F0D29B; --bad-line: #F3C2BC;
   --active-line: var(--accent-line); --note-line: var(--line);
   --good-solid: #22A364; --wait-solid: #E09A1E; --bad-solid: #DC4637;
