@@ -25,24 +25,20 @@ function applyTheme(mode) {
 }
 
 function currentTheme() {
-  try { return localStorage.getItem('sellbird-theme') || 'light'; } catch { return 'light'; }
+  try { return localStorage.getItem('proxenta-theme') || 'light'; } catch { return 'light'; }
 }
 
 function setTheme(mode) {
-  try { localStorage.setItem('sellbird-theme', mode); } catch { /* private mode */ }
+  try { localStorage.setItem('proxenta-theme', mode); } catch { /* private mode */ }
   applyTheme(mode);
 }
 
 (function initTheme() {
-  let saved = 'auto';
+  let saved = 'light';
   try {
-    // Carry the choice over from Harvey, Sellbird's old name.
-    const legacy = localStorage.getItem('harvey-theme');
-    if (legacy && !localStorage.getItem('sellbird-theme')) localStorage.setItem('sellbird-theme', legacy);
-    if (legacy) localStorage.removeItem('harvey-theme');
-    saved = localStorage.getItem('sellbird-theme') || 'auto';
+    saved = localStorage.getItem('proxenta-theme') || 'light';
   } catch { /* ignore */ }
-  applyTheme(THEMES.includes(saved) ? saved : 'auto');
+  applyTheme(THEMES.includes(saved) ? saved : 'light');
 })();
 
 // ── Utilities ──

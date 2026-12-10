@@ -1440,7 +1440,7 @@ button.row { border-radius: 0; }
    ══════════════════════════════════════════════════════════════ */
 
 :root {
-  --paper: #FAFBF9;
+  --paper: #EAF4E5;
   --good-line: #BFE3CD; --wait-line: #F0D29B; --bad-line: #F3C2BC;
   --active-line: var(--accent-line); --note-line: var(--line);
   --good-solid: #22A364; --wait-solid: #E09A1E; --bad-solid: #DC4637;
