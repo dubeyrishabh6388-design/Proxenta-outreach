@@ -63,18 +63,18 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
   /* Proxenta Outreach — Pista, White & Red (light). */
-  --surface: #FFFFFF; --subtle: #EEF5E9; --hover: #E6F0DF; --chip: #E9F2E2;
-  --line: #D7E4CE; --line2: #C2D5B5; --field-edge: #7E9275;
-  --fg: #1A2218; --fg2: #4A5946; --fg3: #697864;
-  --accent: #C92A2A; --accent-h: #A61E1E; --on: #FFFFFF; --soft: #FDECEC;
+  --surface: #FFFFFF; --subtle: #F2F8EE; --hover: #E7F2E1; --chip: #EBF4E6;
+  --line: #CFE2C6; --line2: #B8D2AC; --field-edge: #7A9170;
+  --fg: #162015; --fg2: #465742; --fg3: #647560;
+  --accent: #D62828; --accent-h: #B51D1D; --on: #FFFFFF; --soft: #FDECEC;
   --accent-line: #F5BDBD; --chart-muted: #E8C4C4;
-  --good: #2B7A4B; --good-bg: #E7F4EC;
+  --good: #1F7A47; --good-bg: #E3F4EA;
   --wait: #9C5308; --wait-bg: #FCF2DF;
   --bad:  #B91C1C; --bad-bg:  #FEE2E2;
-  --active: #C92A2A; --active-bg: #FDECEC;
-  --note: #4A5946; --note-bg: #EEF5E9;
-  --track: #DCE7D4; --canvas: #E4EEDB;
-  --c1: #C92A2A; --c2: #5C9442; --c3: #2F7A4D; --c4: #B45309;
+  --active: #D62828; --active-bg: #FDECEC;
+  --note: #465742; --note-bg: #EBF4E6;
+  --track: #D5E5CD; --canvas: #EAF4E5;
+  --c1: #D62828; --c2: #4D8B31; --c3: #1F7A47; --c4: #B45309;
   --dock-shadow: 0 0 0 1px rgb(24 44 58 / .08), 0 2px 4px rgb(24 44 58 / .08), 0 18px 40px -12px rgb(24 44 58 / .35);
   --shadow-pop: 0 0 0 1px rgb(24 44 58 / .08), 0 16px 40px -12px rgb(24 44 58 / .3);
   color-scheme: light;
@@ -145,7 +145,7 @@ body {
   font-family: var(--sans);
   font-size: var(--fs-body);
   line-height: 1.45;
-  background: var(--surface);
+  background: var(--canvas);
   color: var(--fg);
   min-height: 100%;
   display: flex; flex-direction: column;
@@ -1569,7 +1569,7 @@ body { font-size: 14px; line-height: 20px; background: var(--paper); }
 .w:not(.pad) { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-panel); padding: 0; overflow: clip; }
 .w:not(.pad) > .row, .w:not(.pad) > button.row, .w:not(.pad) > div > .row { padding: 12px 20px; }
 .w.pad { border-radius: var(--r-panel); border-color: var(--line); }
-.card, .table-card { border: 1px solid var(--line); box-shadow: none; border-radius: var(--r-panel); background: var(--surface); }
+.card, .table-card { border: 1px solid var(--line); box-shadow: 0 1px 2px rgb(22 32 21 / .04), 0 6px 16px -6px rgb(22 32 21 / .06); border-radius: var(--r-panel); background: var(--surface); }
 .card { padding: 16px 20px; }
 .card > h2, .card-title { font-size: 14px; line-height: 20px; font-weight: 600; letter-spacing: -0.005em; }
 .card .table-card { border: 0; }
@@ -1716,7 +1716,7 @@ th { font: 500 12px/16px var(--sans); letter-spacing: 0; text-transform: none; c
   transition-property: background-color, color; transition-duration: 150ms; transition-timing-function: ease;
 }
 .navitem svg { width: 18px; height: 18px; stroke-width: 1.7; }
-.navitem.on { background: var(--surface); color: var(--fg); font-weight: 550; box-shadow: var(--shadow-xs), 0 0 0 1px var(--line); }
+.navitem.on { background: var(--soft); color: var(--accent); font-weight: 600; box-shadow: 0 0 0 1px var(--accent-line); }
 @media (hover: hover) { .navitem:not(.on):hover { background: var(--subtle); color: var(--fg); } }
 .navitem .nav-count, .navitem .nav-count.on {
   position: static; transform: none; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;

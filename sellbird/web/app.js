@@ -25,7 +25,7 @@ function applyTheme(mode) {
 }
 
 function currentTheme() {
-  try { return localStorage.getItem('sellbird-theme') || 'auto'; } catch { return 'auto'; }
+  try { return localStorage.getItem('sellbird-theme') || 'light'; } catch { return 'light'; }
 }
 
 function setTheme(mode) {
